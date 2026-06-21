@@ -11,6 +11,10 @@ app.get('/twitter', (req, res) => {
     res.send('meowmeow')
 })
 
+app.get('/github',(req,res) => {
+    res.send('ok')
+})
+
 app.listen(process.env.PORT, () => {
   console.log(`Example app listening on port ${port}`)
 })
